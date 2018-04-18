@@ -1,1 +1,5 @@
-Welcome to the eudic_tools wiki!
+[Note for Alfred workflow](https://github.com/cdpath/eudic_tools/wiki/Alfred-workflow)
+
+[Note for PopClip Extension](https://github.com/cdpath/eudic_tools/wiki/PopClip-Extension)
+
+[Note for eudic_helper](https://github.com/cdpath/eudic_tools/wiki/eudic_helper)
