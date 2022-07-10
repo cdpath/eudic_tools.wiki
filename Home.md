@@ -2,4 +2,4 @@
 
 [Note for PopClip Extension](https://github.com/cdpath/eudic_tools/wiki/PopClip-Extension) (deprecated)
 
-[Note for eudic_helper](https://github.com/cdpath/eudic_tools/wiki/eudic_helper)
+[Note for eudic_helper](https://github.com/cdpath/eudic_tools/wiki/eudic_helper) (deprecated)
